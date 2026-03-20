@@ -1,0 +1,23 @@
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    height: 100vh;
+}
+
+body, main, .hero {
+    height: 100% ;
+}
+
+
+.hero{
+ background: url(../imagenes/taza-cafe-al-lado-galleta-puesta-alfeizar-ventana_181624-22130.avif);
+ background-size: 100% 100%;
+ font-size: 1.4rem;
+ font-weight: 600;
+ color: rgb(255, 255, 255);
+ padding: 33px;
+}
